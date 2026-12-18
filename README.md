@@ -20,7 +20,7 @@ To simulate a WDM system using Python and analyze channel separation and inserti
 ## Setup Environment
 Info
 Prepare Python environment for simulation.
-	Import NumPy and Matplotlib
+	Import NumPy and Matplotlib 
 	Define channel wavelengths and powers
 
 ## 2
